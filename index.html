@@ -1,0 +1,1285 @@
+<!DOCTYPE html>
+<html lang="mr" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotel Sai Prasad | साई प्रसाद हॉटेल — Pure Veg · शेवगा स्पेशल</title>
+  <meta name="description" content="Hotel Sai Prasad (साई प्रसाद हॉटेल) — Pure Veg · शेवगा स्पेशल near Karodi Rd, Chhatrapati Sambhajinagar. Full searchable bilingual menu, signature handis, reviews, and directions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#0F0F10',
+            surface: '#171719',
+            surfaceAlt: '#1E1E21',
+            ivory: '#F5F2EB',
+            ivoryMuted: '#B8B2A6',
+            saffron: '#C5A059',
+            saffronLight: '#D8B979',
+            royalBorder: '#2A2A2D'
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <style>
+    :root {
+      --bg-charcoal: #0F0F10;
+      --bg-surface: #171719;
+      --bg-surface-2: #1E1E21;
+      --text-ivory: #F5F2EB;
+      --text-muted: #B8B2A6;
+      --gold: #C5A059;
+      --border: #2A2A2D;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-charcoal);
+      color: var(--text-ivory);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-charcoal);
+      color: var(--text-ivory);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .editorial-grain {
+      background-image: radial-gradient(rgba(197, 160, 89, 0.06) 1px, transparent 0);
+      background-size: 28px 28px;
+    }
+
+    .motion-btn {
+      position: relative;
+      transform-origin: center;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+    }
+    .motion-btn:hover {
+      transform: translateY(-2px) scaleX(1.025) scaleY(0.98);
+      box-shadow: 0 10px 28px -10px rgba(197, 160, 89, 0.35);
+    }
+    .motion-btn:active {
+      transform: translateY(1px) scaleX(0.95) scaleY(1.05);
+      transition-duration: 90ms;
+    }
+
+    .nav-link-sweep {
+      position: relative;
+    }
+    .nav-link-sweep::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: right center;
+      transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link-sweep:hover::after,
+    .nav-link-sweep:focus-visible::after {
+      transform: scaleX(1);
+      transform-origin: left center;
+    }
+
+    .menu-card {
+      background: linear-gradient(180deg, rgba(23, 23, 25, 0.96) 0%, rgba(18, 18, 20, 0.98) 100%);
+      border: 1px solid var(--border);
+      transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1), border-color 300ms ease, box-shadow 360ms ease;
+    }
+    .menu-card:hover {
+      transform: translateY(-5px) rotate(-0.35deg);
+      border-color: rgba(197, 160, 89, 0.58);
+      box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(197, 160, 89, 0.14);
+    }
+
+    .stage-rail-btn.is-active {
+      color: #0F0F10;
+      background: #C5A059;
+      border-color: #C5A059;
+      transform: translateY(-2px);
+    }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #0F0F10; }
+    ::-webkit-scrollbar-thumb { background: #2A2A2D; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #C5A059; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .motion-btn, .menu-card, .nav-link-sweep::after { transition: none !important; }
+      .motion-btn:hover, .motion-btn:active, .menu-card:hover { transform: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-charcoal text-ivory editorial-grain selection:bg-saffron selection:text-charcoal">
+
+  <header id="top-nav" class="sticky top-0 z-50 border-b border-royalBorder/90 bg-charcoal/88 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#hero" class="group flex items-center gap-3 focus:outline-none">
+        <div class="flex h-10 w-10 items-center justify-center rounded-full border border-saffron/60 bg-surface text-saffron font-editorial text-lg font-bold transition-transform duration-300 group-hover:rotate-6">
+          स
+        </div>
+        <div class="leading-tight">
+          <div class="flex items-center gap-2">
+            <span class="font-editorial text-base font-bold tracking-wide text-ivory sm:text-lg" data-i18n="brand_name">साई प्रसाद हॉटेल</span>
+            <span class="hidden rounded-full border border-saffron/40 bg-saffron/10 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-widest text-saffron sm:inline-block" data-i18n="pure_veg_badge">शुद्ध शाकाहारी</span>
+          </div>
+          <p class="text-[11px] tracking-wider text-ivoryMuted" data-i18n="motto">|| अन्न पूर्ण ब्रम्ह || · शेवगा स्पेशल</p>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-xs font-medium uppercase tracking-[0.18em] text-ivoryMuted md:flex" aria-label="Primary">
+        <a href="#stage" class="nav-link-sweep hover:text-ivory" data-i18n="nav_stage">सिग्नेचर स्टेज</a>
+        <a href="#menu" class="nav-link-sweep hover:text-ivory" data-i18n="nav_menu">संपूर्ण मेनू</a>
+        <a href="#craft" class="nav-link-sweep hover:text-ivory" data-i18n="nav_craft">कलात्मकता</a>
+        <a href="#reviews" class="nav-link-sweep hover:text-ivory" data-i18n="nav_reviews">पुनरावलोकने</a>
+        <a href="#location" class="nav-link-sweep hover:text-ivory" data-i18n="nav_location">पत्ता</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button
+          id="lang-toggle"
+          type="button"
+          class="motion-btn rounded-full border border-saffron/60 bg-surface px-3.5 py-1.5 text-xs font-semibold tracking-wider text-saffron hover:bg-saffron hover:text-charcoal"
+          aria-pressed="true"
+        >
+          EN / मराठी
+        </button>
+        <a
+          href="https://maps.app.goo.gl/eBKxKKYJBHbRwzL26?g_st=ac"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="motion-btn hidden items-center gap-1.5 rounded-full bg-saffron px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-charcoal sm:inline-flex"
+          data-i18n="directions_cta"
+        >
+          दिशानिर्देश
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section id="hero" class="relative overflow-hidden border-b border-royalBorder">
+    <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:py-20 lg:px-8">
+      <div class="space-y-6 lg:col-span-7">
+        <div class="hero-stagger inline-flex flex-wrap items-center gap-2.5 rounded-full border border-royalBorder bg-surface px-4 py-1.5 text-xs text-ivoryMuted">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          <span class="font-semibold text-ivory" data-i18n="open_status">सुरू · रात्री १२ पर्यंत</span>
+          <span class="text-royalBorder">|</span>
+          <span>₹200–400</span>
+          <span class="text-royalBorder">|</span>
+          <span class="text-saffron font-semibold">4.1★ (1,466)</span>
+        </div>
+
+        <div class="hero-stagger space-y-2">
+          <p class="text-xs font-semibold uppercase tracking-[0.28em] text-saffron" data-i18n="hero_kicker">
+            शुद्ध शाकाहारी · शेवगा स्पेशल · करोडी रोड परिसर
+          </p>
+          <h1 class="font-editorial text-4xl font-bold leading-[1.06] tracking-tight text-ivory sm:text-6xl lg:text-7xl">
+            <span data-i18n="hero_title_main">साई प्रसाद हॉटेल</span>
+            <span class="mt-2 block italic text-saffron font-semibold text-2xl sm:text-4xl lg:text-5xl" data-i18n="hero_title_sub">
+              Hotel Sai Prasad
+            </span>
+          </h1>
+        </div>
+
+        <p class="hero-stagger max-w-2xl text-sm leading-relaxed text-ivoryMuted sm:text-base" data-i18n="hero_desc">
+          खमंग मसाल्यातील मातीची हंडी, खास शेवगा स्पेशल, तवा पिठलं व मिरची ठेचा, तसेच उत्तर भारतीय आणि चायनिज शाकाहारी पदार्थ.
+        </p>
+
+        <div class="hero-stagger flex flex-wrap items-center gap-3 pt-1">
+          <a href="#menu" class="motion-btn rounded-full bg-saffron px-6 py-3 text-sm font-bold text-charcoal" data-i18n="explore_menu">
+            संपूर्ण मेनू पहा
+          </a>
+          <a href="#stage" class="motion-btn rounded-full border border-royalBorder bg-surface px-6 py-3 text-sm font-semibold text-ivory hover:border-saffron/70" data-i18n="view_stage">
+            सिग्नेचर स्टेज
+          </a>
+          <a
+            href="https://maps.app.goo.gl/eBKxKKYJBHbRwzL26?g_st=ac"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="motion-btn rounded-full border border-saffron/45 bg-saffron/10 px-5 py-3 text-sm font-semibold text-saffron hover:bg-saffron hover:text-charcoal"
+            data-i18n="directions_btn"
+          >
+            Google Maps वर उघडा
+          </a>
+        </div>
+
+        <div class="hero-stagger grid grid-cols-1 gap-2.5 pt-3 sm:grid-cols-3">
+          <div class="rounded-xl border border-royalBorder bg-surface/90 px-4 py-3">
+            <p class="text-[11px] uppercase tracking-widest text-saffron" data-i18n="prep_label">स्वयंपाकघर सूचना</p>
+            <p class="mt-0.5 text-sm font-semibold text-ivory" data-i18n="prep_val">अंदाजे २०–२५ मिनिटे तयारी वेळ</p>
+          </div>
+          <div class="rounded-xl border border-royalBorder bg-surface/90 px-4 py-3">
+            <p class="text-[11px] uppercase tracking-widest text-saffron" data-i18n="events_label">पार्टी व वाढदिवस</p>
+            <p class="mt-0.5 text-sm font-semibold text-ivory" data-i18n="events_val">पार्टी व बर्थडे ऑर्डर्स स्वीकारल्या जातात</p>
+          </div>
+          <div class="rounded-xl border border-royalBorder bg-surface/90 px-4 py-3">
+            <p class="text-[11px] uppercase tracking-widest text-saffron" data-i18n="rules_label">नियम व शिस्त</p>
+            <p class="mt-0.5 text-sm font-semibold text-ivory" data-i18n="rules_val">धूम्रपान व मद्यपान बंद</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-stagger lg:col-span-5">
+        <div class="relative overflow-hidden rounded-3xl border border-royalBorder bg-surface shadow-2xl">
+          <div class="aspect-[4/5] w-full overflow-hidden bg-surfaceAlt">
+            <img
+              src="images/hero-shevga-handi.jpg"
+              alt="Hotel Sai Prasad signature Shevga Handi"
+              class="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+              onerror="handleImgFallback(this, 'SHEVGA HANDI', '₹330 / ₹530')"
+            />
+          </div>
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-charcoal via-charcoal/85 to-transparent p-6">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.24em] text-saffron" data-i18n="motto">|| अन्न पूर्ण ब्रम्ह || · शेवगा स्पेशल</p>
+            <p class="mt-1 font-editorial text-2xl font-bold text-ivory" data-i18n="hero_card_title">शेवगा हंडी · खास हंडी बेत</p>
+            <p class="mt-1 text-xs text-ivoryMuted" data-i18n="hero_card_sub">हाफ ₹330 · फुल ₹530 — कुटुंबासाठी खास ताज्या मसाल्यात</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stage" class="border-b border-royalBorder py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.26em] text-saffron" data-i18n="stage_kicker">इंटरॅक्टिव्ह सिग्नेचर शोकेस</p>
+          <h2 class="mt-2 font-editorial text-3xl font-bold text-ivory sm:text-5xl" data-i18n="stage_title">मूव्हेबल डिश स्टेज</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="stage-prev" type="button" class="motion-btn rounded-full border border-royalBorder bg-surface px-4 py-2 text-xs font-semibold uppercase tracking-wider text-ivory hover:border-saffron">
+            ← <span data-i18n="prev">मागे</span>
+          </button>
+          <button id="stage-next" type="button" class="motion-btn rounded-full border border-royalBorder bg-surface px-4 py-2 text-xs font-semibold uppercase tracking-wider text-ivory hover:border-saffron">
+            <span data-i18n="next">पुढे</span> →
+          </button>
+        </div>
+      </div>
+
+      <div id="stage-rail" class="mt-6 flex flex-wrap gap-2" role="tablist" aria-label="Signature dishes"></div>
+
+      <div id="stage-viewport" class="mt-6 cursor-grab active:cursor-grabbing select-none overflow-hidden rounded-3xl border border-royalBorder bg-surface shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="relative aspect-[16/11] lg:aspect-auto lg:col-span-7 overflow-hidden bg-surfaceAlt">
+            <img
+              id="stage-img"
+              src="images/stage-shevga-handi.jpg"
+              alt="Signature dish preview"
+              class="h-full w-full object-cover"
+              onerror="handleImgFallback(this, 'SAI PRASAD', 'PURE VEG')"
+            />
+            <div class="pointer-events-none absolute left-5 top-5 rounded-full border border-saffron/50 bg-charcoal/85 px-4 py-1.5 font-editorial text-sm font-bold text-saffron backdrop-blur-md" id="stage-num">
+              01 / 05
+            </div>
+          </div>
+
+          <div class="flex flex-col justify-between p-6 sm:p-10 lg:col-span-5">
+            <div class="space-y-4">
+              <div class="inline-flex items-center gap-2 rounded-full border border-saffron/30 bg-saffron/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-widest text-saffron" id="stage-tag">
+                खास मातीची हंडी
+              </div>
+              <h3 id="stage-name" class="font-editorial text-3xl font-bold text-ivory sm:text-4xl">शेवगा हंडी</h3>
+              <p id="stage-sub" class="text-xs font-medium uppercase tracking-[0.2em] text-ivoryMuted">Shevga Handi</p>
+              <p id="stage-desc" class="text-sm leading-relaxed text-ivoryMuted"></p>
+
+              <div id="stage-portions" class="pt-2">
+                <p class="mb-2 text-[11px] font-semibold uppercase tracking-widest text-ivoryMuted" data-i18n="portion_label">प्रमाण / सर्व्हिंग</p>
+                <div id="stage-portion-buttons" class="flex flex-wrap gap-2"></div>
+              </div>
+            </div>
+
+            <div class="mt-8 border-t border-royalBorder pt-6">
+              <div class="flex items-baseline justify-between">
+                <span class="text-xs uppercase tracking-widest text-ivoryMuted" data-i18n="menu_price">मेनू दर</span>
+                <span id="stage-price" class="font-editorial text-3xl font-bold text-saffron">₹330</span>
+              </div>
+              <p class="mt-3 text-[11px] text-ivoryMuted" data-i18n="stage_hint">
+                कार्ड ड्रॅग/स्वाइप करा, अ‍ॅरो कीज वापरा किंवा ०१–०५ वर क्लिक करा.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="border-b border-royalBorder py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.26em] text-saffron" data-i18n="menu_kicker">संपूर्ण दरपत्रक</p>
+          <h2 class="mt-2 font-editorial text-3xl font-bold text-ivory sm:text-5xl" data-i18n="menu_title">संपूर्ण मेनू यादी</h2>
+          <p class="mt-2 max-w-2xl text-sm text-ivoryMuted" data-i18n="menu_desc">
+            हॉटेल साई प्रसाद मधील सर्व विभाग व दर — मराठी किंवा इंग्रजी नावाने शोधा.
+          </p>
+        </div>
+
+        <div class="flex w-full flex-col gap-3 sm:flex-row lg:w-auto">
+          <label class="relative flex-1 sm:w-72">
+            <span class="sr-only" data-i18n="search_label">पदार्थ शोधा</span>
+            <input
+              id="menu-search"
+              type="search"
+              placeholder="पदार्थ शोधा (उदा. शेवगा, पनीर, ठेचा)..."
+              class="w-full rounded-full border border-royalBorder bg-surface px-4 py-2.5 text-sm text-ivory placeholder:text-ivoryMuted/60 focus:border-saffron focus:outline-none"
+            />
+          </label>
+          <button
+            id="menu-reset"
+            type="button"
+            class="motion-btn rounded-full border border-royalBorder bg-surfaceAlt px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-ivoryMuted hover:border-saffron hover:text-ivory"
+            data-i18n="reset_filters"
+          >
+            रीसेट
+          </button>
+        </div>
+      </div>
+
+      <div id="category-pills" class="mt-7 flex flex-wrap gap-2" role="tablist" aria-label="Menu categories"></div>
+
+      <div class="mt-6 flex items-center justify-between text-xs text-ivoryMuted">
+        <span id="menu-count"></span>
+        <span data-i18n="pure_veg_note">१००% शुद्ध शाकाहारी स्वयंपाकघर</span>
+      </div>
+
+      <div id="menu-sections" class="mt-8 space-y-12"></div>
+    </div>
+  </section>
+
+  <section id="craft" class="border-b border-royalBorder bg-surface/45 py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs font-semibold uppercase tracking-[0.26em] text-saffron" data-i18n="craft_kicker">संपादकीय विभाग</p>
+        <h2 class="mt-2 font-editorial text-3xl font-bold text-ivory sm:text-5xl" data-i18n="craft_title">शेवगा व हंडी परंपरा</h2>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+        <article class="craft-card menu-card rounded-2xl p-6 sm:p-7">
+          <span class="font-editorial text-3xl font-bold text-saffron">I</span>
+          <h3 class="mt-3 font-editorial text-2xl font-bold text-ivory" data-i18n="craft_1_title">भाजलेला मसाला व हंडी सील</h3>
+          <p class="mt-3 text-sm leading-relaxed text-ivoryMuted" data-i18n="craft_1_desc">
+            शेवगा, काजू, पनीर, व्हेज, वांगे व शेवभाजी हंडी हाफ व फुल आकारात उपलब्ध.
+          </p>
+        </article>
+
+        <article class="craft-card menu-card rounded-2xl p-6 sm:p-7">
+          <span class="font-editorial text-3xl font-bold text-saffron">II</span>
+          <h3 class="mt-3 font-editorial text-2xl font-bold text-ivory" data-i18n="craft_2_title">गावठी तवा व ठेचा</h3>
+          <p class="mt-3 text-sm leading-relaxed text-ivoryMuted" data-i18n="craft_2_desc">
+            तवा पिठलं, ठेचा भाकर आणि झणझणीत मिरची ठेचा — पारंपरिक चव.
+          </p>
+        </article>
+
+        <article class="craft-card menu-card rounded-2xl p-6 sm:p-7">
+          <span class="font-editorial text-3xl font-bold text-saffron">III</span>
+          <h3 class="mt-3 font-editorial text-2xl font-bold text-ivory" data-i18n="craft_3_title">समारंभ व शिस्त</h3>
+          <p class="mt-3 text-sm leading-relaxed text-ivoryMuted" data-i18n="craft_3_desc">
+            पार्टी व वाढदिवसाच्या ऑर्डर्ससाठी पूर्वसूचना द्यावी (~२०–२५ मि.). धूम्रपान व मद्यपान पूर्णपणे बंद.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="border-b border-royalBorder py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.26em] text-saffron" data-i18n="reviews_kicker">पाहुण्यांचा प्रतिसाद</p>
+          <h2 class="mt-2 font-editorial text-3xl font-bold text-ivory sm:text-5xl" data-i18n="reviews_title">रेटिंग व अभिप्राय</h2>
+          <p class="mt-2 max-w-2xl text-xs sm:text-sm text-ivoryMuted" data-i18n="reviews_disclaimer">
+            पडताळलेले अभिप्राय जोडल्या जाईपर्यंत नमुना / तात्पुरते अभिप्राय दर्शवले आहेत.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-4 rounded-2xl border border-saffron/40 bg-surface px-6 py-4">
+          <div class="font-editorial text-4xl font-bold text-saffron">4.1★</div>
+          <div class="text-xs leading-snug text-ivoryMuted">
+            <p class="font-semibold text-ivory" data-i18n="reviews_count">१,४६६ पुनरावलोकने</p>
+            <p data-i18n="reviews_sub">शुद्ध शाकाहारी · फॅमिली डायनिंग</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="review-tabs" class="mt-7 flex flex-wrap gap-2" role="tablist" aria-label="Review categories"></div>
+      <div id="review-cards" class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-3"></div>
+    </div>
+  </section>
+
+  <section id="location" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+        <div class="space-y-5 lg:col-span-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.26em] text-saffron" data-i18n="loc_kicker">पत्ता व नकाशा</p>
+          <h2 class="font-editorial text-3xl font-bold text-ivory sm:text-5xl" data-i18n="loc_title">करोडी रोड परिसर, छत्रपती संभाजीनगर</h2>
+          <p class="text-sm leading-relaxed text-ivoryMuted" data-i18n="loc_desc">
+            संध्याकाळच्या फॅमिली डिनर, शेवगा हंडी आणि समारंभांसाठी सोयीस्कर ठिकाण. रात्री १२ पर्यंत सुरू.
+          </p>
+
+          <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <div class="rounded-2xl border border-royalBorder bg-surface p-4">
+              <p class="text-[11px] uppercase tracking-widest text-saffron" data-i18n="hours_label">वेळ</p>
+              <p class="mt-1 text-sm font-semibold text-ivory" data-i18n="open_status">सुरू · रात्री १२ पर्यंत</p>
+            </div>
+            <div class="rounded-2xl border border-royalBorder bg-surface p-4">
+              <p class="text-[11px] uppercase tracking-widest text-saffron" data-i18n="price_range_label">अंदाजे खर्च</p>
+              <p class="mt-1 text-sm font-semibold text-ivory">₹200–400 per guest</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a
+              href="https://maps.app.goo.gl/eBKxKKYJBHbRwzL26?g_st=ac"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="motion-btn inline-flex items-center gap-2 rounded-full bg-saffron px-6 py-3 text-sm font-bold text-charcoal"
+              data-i18n="get_directions"
+            >
+              दिशानिर्देश मिळवा (Google Maps) →
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="overflow-hidden rounded-3xl border border-royalBorder bg-surface p-6 sm:p-8 shadow-2xl">
+            <div class="relative overflow-hidden rounded-2xl border border-royalBorder bg-charcoal p-6">
+              <div class="flex items-center justify-between border-b border-royalBorder pb-4">
+                <div>
+                  <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-saffron" data-i18n="map_pin_label">नकाशा संदर्भ</p>
+                  <p class="mt-1 font-editorial text-2xl font-bold text-ivory">साई प्रसाद हॉटेल</p>
+                </div>
+                <span class="rounded-full border border-saffron/40 bg-saffron/10 px-3 py-1 text-xs font-semibold text-saffron">4.1★</span>
+              </div>
+
+              <div class="my-6 space-y-2 text-sm text-ivoryMuted">
+                <p><strong class="text-ivory" data-i18n="corridor_label">परिसर:</strong> Karodi Rd Area, Chhatrapati Sambhajinagar</p>
+                <p><strong class="text-ivory" data-i18n="specialty_label">वैशिष्ट्य:</strong> Pure Veg · शेवगा स्पेशल · Clay Handis</p>
+                <p><strong class="text-ivory" data-i18n="policy_label">नियम:</strong> No Smoking | No Drinking · Party &amp; Birthday orders accepted</p>
+              </div>
+
+              <a
+                href="https://maps.app.goo.gl/eBKxKKYJBHbRwzL26?g_st=ac"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="motion-btn flex w-full items-center justify-center gap-2 rounded-xl border border-saffron/60 bg-saffron/15 px-4 py-3 text-sm font-bold text-saffron hover:bg-saffron hover:text-charcoal"
+                data-i18n="open_map_card"
+              >
+                Google Maps वर लोकेशन पहा
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-royalBorder bg-surface px-4 py-12 sm:px-6 lg:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+      <div>
+        <p class="font-editorial text-xl font-bold text-ivory">Hotel Sai Prasad · साई प्रसाद हॉटेल</p>
+        <p class="mt-1 text-xs tracking-wider text-saffron">|| अन्न पूर्ण ब्रम्ह || · Pure Veg · No Smoking | No Drinking</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 text-xs text-ivoryMuted">
+        <span>Open · Closes 12 AM</span>
+        <span>·</span>
+        <span>~20–25 min prep notice</span>
+        <span>·</span>
+        <a href="https://maps.app.goo.gl/eBKxKKYJBHbRwzL26?g_st=ac" target="_blank" rel="noopener noreferrer" class="font-semibold text-saffron hover:underline">
+          Directions
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handleImgFallback(img, title, price) {
+      if (img.dataset.fallbackApplied) return;
+      img.dataset.fallbackApplied = 'true';
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#171719"/>
+            <stop offset="100%" stop-color="#0F0F10"/>
+          </linearGradient>
+        </defs>
+        <rect width="800" height="600" fill="url(#g)"/>
+        <rect x="28" y="28" width="744" height="544" rx="24" fill="none" stroke="#C5A059" stroke-opacity="0.35" stroke-width="2"/>
+        <text x="400" y="255" text-anchor="middle" fill="#C5A059" font-family="Georgia, serif" font-size="24" letter-spacing="6">SAI PRASAD · PURE VEG</text>
+        <text x="400" y="315" text-anchor="middle" fill="#F5F2EB" font-family="Georgia, serif" font-size="44" font-weight="700">${escapeXml(title)}</text>
+        <text x="400" y="370" text-anchor="middle" fill="#B8B2A6" font-family="sans-serif" font-size="24">${escapeXml(price)}</text>
+      </svg>`;
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    function escapeXml(str) {
+      return String(str).replace(/[<>&'"]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' }[c]));
+    }
+
+    const I18N = {
+      mr: {
+        brand_name: 'साई प्रसाद हॉटेल',
+        pure_veg_badge: 'शुद्ध शाकाहारी',
+        motto: '|| अन्न पूर्ण ब्रम्ह || · शेवगा स्पेशल',
+        nav_stage: 'सिग्नेचर स्टेज',
+        nav_menu: 'संपूर्ण मेनू',
+        nav_craft: 'कलात्मकता',
+        nav_reviews: 'पुनरावलोकने',
+        nav_location: 'पत्ता',
+        directions_cta: 'दिशानिर्देश',
+        open_status: 'सुरू · रात्री १२ पर्यंत',
+        hero_kicker: 'शुद्ध शाकाहारी · शेवगा स्पेशल · करोडी रोड परिसर',
+        hero_title_main: 'साई प्रसाद हॉटेल',
+        hero_title_sub: 'Hotel Sai Prasad',
+        hero_desc: 'खमंग मसाल्यातील मातीची हंडी, खास शेवगा स्पेशल, तवा पिठलं व मिरची ठेचा, तसेच उत्तर भारतीय आणि चायनिज शाकाहारी पदार्थ.',
+        explore_menu: 'संपूर्ण मेनू पहा',
+        view_stage: 'सिग्नेचर स्टेज',
+        directions_btn: 'Google Maps वर उघडा',
+        prep_label: 'स्वयंपाकघर सूचना',
+        prep_val: 'अंदाजे २०–२५ मिनिटे तयारी वेळ',
+        events_label: 'पार्टी व वाढदिवस',
+        events_val: 'पार्टी व बर्थडे ऑर्डर्स स्वीकारल्या जातात',
+        rules_label: 'नियम व शिस्त',
+        rules_val: 'धूम्रपान व मद्यपान बंद',
+        hero_card_title: 'शेवगा हंडी · खास हंडी बेत',
+        hero_card_sub: 'हाफ ₹330 · फुल ₹530 — कुटुंबासाठी खास ताज्या मसाल्यात',
+        stage_kicker: 'इंटरॅक्टिव्ह सिग्नेचर शोकेस',
+        stage_title: 'मूव्हेबल डिश स्टेज',
+        prev: 'मागे',
+        next: 'पुढे',
+        portion_label: 'प्रमाण / सर्व्हिंग',
+        menu_price: 'मेनू दर',
+        stage_hint: 'कार्ड ड्रॅग/स्वाइप करा, अ‍ॅरो कीज वापरा किंवा ०१–०५ वर क्लिक करा.',
+        menu_kicker: 'संपूर्ण दरपत्रक',
+        menu_title: 'संपूर्ण मेनू यादी',
+        menu_desc: 'हॉटेल साई प्रसाद मधील सर्व विभाग व दर — मराठी किंवा इंग्रजी नावाने शोधा.',
+        search_placeholder: 'पदार्थ शोधा (उदा. शेवगा, पनीर, ठेचा)...',
+        reset_filters: 'रीसेट',
+        pure_veg_note: '१००% शुद्ध शाकाहारी स्वयंपाकघर',
+        craft_kicker: 'संपादकीय विभाग',
+        craft_title: 'शेवगा व हंडी परंपरा',
+        craft_1_title: 'भाजलेला मसाला व हंडी सील',
+        craft_1_desc: 'शेवगा, काजू, पनीर, व्हेज, वांगे व शेवभाजी हंडी हाफ व फुल आकारात उपलब्ध.',
+        craft_2_title: 'गावठी तवा व ठेचा',
+        craft_2_desc: 'तवा पिठलं, ठेचा भाकर आणि झणझणीत मिरची ठेचा — पारंपरिक चव.',
+        craft_3_title: 'समारंभ व शिस्त',
+        craft_3_desc: 'पार्टी व वाढदिवसाच्या ऑर्डर्ससाठी पूर्वसूचना द्यावी (~२०–२५ मि.). धूम्रपान व मद्यपान पूर्णपणे बंद.',
+        reviews_kicker: 'पाहुण्यांचा प्रतिसाद',
+        reviews_title: 'रेटिंग व अभिप्राय',
+        reviews_disclaimer: 'पडताळलेले अभिप्राय जोडल्या जाईपर्यंत नमुना / तात्पुरते अभिप्राय दर्शवले आहेत.',
+        reviews_count: '१,४६६ पुनरावलोकने',
+        reviews_sub: 'शुद्ध शाकाहारी · फॅमिली डायनिंग',
+        loc_kicker: 'पत्ता व नकाशा',
+        loc_title: 'करोडी रोड परिसर, छत्रपती संभाजीनगर',
+        loc_desc: 'संध्याकाळच्या फॅमिली डिनर, शेवगा हंडी आणि समारंभांसाठी सोयीस्कर ठिकाण. रात्री १२ पर्यंत सुरू.',
+        hours_label: 'वेळ',
+        price_range_label: 'अंदाजे खर्च',
+        get_directions: 'दिशानिर्देश मिळवा (Google Maps) →',
+        map_pin_label: 'नकाशा संदर्भ',
+        corridor_label: 'परिसर:',
+        specialty_label: 'वैशिष्ट्य:',
+        policy_label: 'नियम:',
+        open_map_card: 'Google Maps वर लोकेशन पहा'
+      },
+      en: {
+        brand_name: 'Hotel Sai Prasad',
+        pure_veg_badge: 'Pure Veg',
+        motto: '|| अन्न पूर्ण ब्रम्ह || · शेवगा स्पेशल',
+        nav_stage: 'Signature Stage',
+        nav_menu: 'Full Menu',
+        nav_craft: 'Craft',
+        nav_reviews: 'Reviews',
+        nav_location: 'Location',
+        directions_cta: 'Directions',
+        open_status: 'Open · Closes 12 AM',
+        hero_kicker: 'Pure Veg · शेवगा स्पेशल · Karodi Rd Area',
+        hero_title_main: 'Hotel Sai Prasad',
+        hero_title_sub: 'साई प्रसाद हॉटेल',
+        hero_desc: 'Slow-simmered Maharashtrian clay handis, bold Shevga specials, rustic Tava Pithla & Mirchi Thecha, and classic North Indian & Indo-Chinese vegetarian plates.',
+        explore_menu: 'Explore Full Menu',
+        view_stage: 'Signature Stage',
+        directions_btn: 'Open in Google Maps',
+        prep_label: 'Kitchen Notice',
+        prep_val: '~20–25 min prep notice',
+        events_label: 'Events & Gatherings',
+        events_val: 'Party & Birthday orders accepted',
+        rules_label: 'House Standards',
+        rules_val: 'No Smoking | No Drinking',
+        hero_card_title: 'शेवगा हंडी · Clay Handi Craft',
+        hero_card_sub: 'Half ₹330 · Full ₹530 — Freshly sealed for dine-in & family tables',
+        stage_kicker: 'Interactive Signature Showcase',
+        stage_title: 'Movable Dish Stage',
+        prev: 'Prev',
+        next: 'Next',
+        portion_label: 'Portion / Serving',
+        menu_price: 'Menu Price',
+        stage_hint: 'Drag or swipe across the card, use arrow keys, or tap 01–05 to inspect signature dishes.',
+        menu_kicker: 'Complete House Tariff',
+        menu_title: 'Full Menu Directory',
+        menu_desc: 'Every category and rate card item from Hotel Sai Prasad — search by Marathi or English dish name.',
+        search_placeholder: 'Search dish (e.g. Shevga, Paneer, Thecha)...',
+        reset_filters: 'Reset',
+        pure_veg_note: '100% Pure Vegetarian Kitchen',
+        craft_kicker: 'Editorial Chapters',
+        craft_title: 'Signature Shevga & Handi Craft',
+        craft_1_title: 'Roasted Masala & Handi Seal',
+        craft_1_desc: 'Shevga, Kaju, Paneer, Veg, Baingan, and Shevbhaji handis in Half and Full portions.',
+        craft_2_title: 'Gaavran Tava & Thecha',
+        craft_2_desc: 'Tava Pithla, Thecha Bhakar, and Mirchi Thecha crafted with traditional warmth.',
+        craft_3_title: 'Celebrations & Table Etiquette',
+        craft_3_desc: 'Party and birthday orders welcomed with ~20–25 min notice. No Smoking | No Drinking.',
+        reviews_kicker: 'Guest Sentiment',
+        reviews_title: 'Ratings & Guest Notes',
+        reviews_disclaimer: 'Sample / placeholder guest review quotes shown until verified reviews are pasted in.',
+        reviews_count: '1,466 reviews',
+        reviews_sub: 'Pure Veg · Family & Highway Dining',
+        loc_kicker: 'Find Us',
+        loc_title: 'Karodi Rd Area, Chhatrapati Sambhajinagar',
+        loc_desc: 'Situated along the Karodi Rd corridor for evening family dinners and celebrations. Open till 12 AM.',
+        hours_label: 'Hours',
+        price_range_label: 'Typical Spend',
+        get_directions: 'Get Directions (Google Maps) →',
+        map_pin_label: 'Map Reference',
+        corridor_label: 'Corridor:',
+        specialty_label: 'Specialty:',
+        policy_label: 'Policies:',
+        open_map_card: 'Open Location Pin in Google Maps'
+      }
+    };
+
+    const STAGE_DISHES = [
+      {
+        num: '01',
+        en: 'Shevga Handi',
+        mr: 'शेवगा हंडी',
+        tagEn: 'Signature Clay Handi',
+        tagMr: 'खास मातीची हंडी',
+        descEn: 'Tender drumstick pods simmered in roasted spices and clay-pot aroma.',
+        descMr: 'खमंग भाजलेल्या मसाल्यात शिजवलेली खास शेवगा हंडी.',
+        img: 'images/stage-shevga-handi.jpg',
+        portions: [
+          { labelEn: 'Half', labelMr: 'हाफ', price: '₹330' },
+          { labelEn: 'Full', labelMr: 'फुल', price: '₹530' }
+        ]
+      },
+      {
+        num: '02',
+        en: 'Kaju Handi',
+        mr: 'काजू हंडी',
+        tagEn: 'Royal Handi',
+        tagMr: 'शाही हंडी',
+        descEn: 'Velvety cashew gravy slow-cooked in a sealed handi.',
+        descMr: 'मऊ काजू व खमंग ग्रेव्हीतील शाही काजू हंडी.',
+        img: 'images/stage-kaju-handi.jpg',
+        portions: [
+          { labelEn: 'Half', labelMr: 'हाफ', price: '₹390' },
+          { labelEn: 'Full', labelMr: 'फुल', price: '₹620' }
+        ]
+      },
+      {
+        num: '03',
+        en: 'Paneer Handi',
+        mr: 'पनीर हंडी',
+        tagEn: 'Chef Favorite',
+        tagMr: 'खास पनीर',
+        descEn: 'Soft paneer cubes simmered in aromatic handi masala.',
+        descMr: 'मऊ पनीर व झणझणीत हंडी मसाल्यातील पनीर हंडी.',
+        img: 'images/stage-paneer-handi.jpg',
+        portions: [
+          { labelEn: 'Half', labelMr: 'हाफ', price: '₹390' },
+          { labelEn: 'Full', labelMr: 'फुल', price: '₹620' }
+        ]
+      },
+      {
+        num: '04',
+        en: 'Tava Pithla',
+        mr: 'तवा पिठलं',
+        tagEn: 'Sai Prasad Special',
+        tagMr: 'साई प्रसाद स्पेशल',
+        descEn: 'Rustic gram-flour tawa pithla tempered with garlic and house spices.',
+        descMr: 'लसूण, कढीपत्ता व खास फोडणीतील खमंग तवा पिठलं.',
+        img: 'images/stage-tava-pithla.jpg',
+        portions: [
+          { labelEn: 'Special', labelMr: 'स्पेशल', price: '₹160' },
+          { labelEn: 'Regular', labelMr: 'रेग्युलर', price: '₹150' }
+        ]
+      },
+      {
+        num: '05',
+        en: 'Mirchi Thecha',
+        mr: 'मिरची ठेचा',
+        tagEn: 'Regional Accompaniment',
+        tagMr: 'गावठी साथ',
+        descEn: 'Stone-crushed green chili & garlic thecha.',
+        descMr: 'भाकर व हंडीसोबत खुलणारा झणझणीत मिरची ठेचा.',
+        img: 'images/stage-mirchi-thecha.jpg',
+        portions: [
+          { labelEn: 'Plate', labelMr: 'प्लेट', price: '₹60' }
+        ]
+      }
+    ];
+
+    const MENU_CATEGORIES = [
+      {
+        id: 'snacks',
+        en: 'Snacks',
+        mr: 'स्नॅक्स',
+        items: [
+          { en: 'Papad F/m Masala', mr: 'पापड फ्राय / मसाला', price: '₹30', img: 'images/menu-papad.jpg' },
+          { en: 'Rosted Papad', mr: 'रोस्टेड पापड', price: '₹20', img: 'images/menu-roasted-papad.jpg' },
+          { en: 'Cheese Pakoda', mr: 'चीज पकोडा', price: '₹190', img: 'images/menu-cheese-pakoda.jpg' },
+          { en: 'Finger Chips', mr: 'फिंगर चिप्स', price: '₹140', img: 'images/menu-finger-chips.jpg' },
+          { en: 'Kanda Pakoda', mr: 'कांदा पकोडा', price: '₹120', img: 'images/menu-kanda-pakoda.jpg' },
+          { en: 'Aloo Pakoda', mr: 'बटाटा पकोडा', price: '₹120', img: 'images/menu-aloo-pakoda.jpg' },
+          { en: 'Paneer Pakoda', mr: 'पनीर पकोडा', price: '₹180', img: 'images/menu-paneer-pakoda.jpg' },
+          { en: 'Bhendi Kurkuri', mr: 'भेंडी कुरकुरी', price: '₹190', img: 'images/menu-bhendi-kurkuri.jpg' },
+          { en: 'Chana Roast', mr: 'चना रोस्ट', price: '₹180', img: 'images/menu-chana-roast.jpg' },
+          { en: 'Soyabin Kanteky', mr: 'सोयाबीन केंटकी', price: '₹150', img: 'images/menu-soyabin-kanteky.jpg' },
+          { en: 'Gobi Kanteky', mr: 'गोबी केंटकी', price: '₹170', img: 'images/menu-gobi-kanteky.jpg' },
+          { en: 'Panner Kanteky', mr: 'पनीर केंटकी', price: '₹170', img: 'images/menu-paneer-kanteky.jpg' },
+          { en: 'Chana Fry', mr: 'चना फ्राय', price: '₹150', img: 'images/menu-chana-fry.jpg' },
+          { en: 'Matki Fry', mr: 'मटकी फ्राय', price: '₹150', img: 'images/menu-matki-fry.jpg' },
+          { en: 'Green Piece Fry', mr: 'हिरवा वाटाणा फ्राय', price: '₹180', img: 'images/menu-peas-fry.jpg' },
+          { en: 'Soyabin Fry', mr: 'सोयाबीन फ्राय', price: '₹160', img: 'images/menu-soyabin-fry.jpg' },
+          { en: 'Lasan Fry', mr: 'लसूण फ्राय', price: '₹160', img: 'images/menu-lasan-fry.jpg' }
+        ]
+      },
+      {
+        id: 'chinese-snacks',
+        en: 'Chinese Snacks',
+        mr: 'चायनिज स्नॅक्स',
+        items: [
+          { en: 'Veg Manchurian Dry', mr: 'व्हेज मंचुरियन ड्राय', price: '₹170', img: 'images/menu-veg-manchurian-dry.jpg' },
+          { en: 'Gobi Manchurian Dry', mr: 'गोबी मंचुरियन ड्राय', price: '₹170', img: 'images/menu-veg-manchurian-dry.jpg' },
+          { en: 'Veg Crispy', mr: 'व्हेज क्रिस्पी', price: '₹190', img: 'images/menu-veg-manchurian-dry.jpg' },
+          { en: 'Paneer 65', mr: 'पनीर ६५', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer Chilly Dry', mr: 'पनीर चिली ड्राय', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer Crispy', mr: 'पनीर क्रिस्पी', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Soyabin Kantaky', mr: 'सोयाबीन केंटकी', price: '₹170', img: 'images/menu-veg-manchurian-dry.jpg' },
+          { en: 'Soyabin Chilly', mr: 'सोयाबीन चिली', price: '₹170', img: 'images/menu-veg-manchurian-dry.jpg' }
+        ]
+      },
+      {
+        id: 'chinese-rice',
+        en: 'Chinese Rice',
+        mr: 'चायनिज राईस',
+        items: [
+          { en: 'Veg Manchurian Rice', mr: 'व्हेज मंचुरियन राईस', price: '₹150', img: 'images/menu-veg-biryani.jpg' },
+          { en: 'Veg Fried Rice', mr: 'व्हेज फ्राईड राईस', price: '₹150', img: 'images/menu-veg-biryani.jpg' },
+          { en: 'Veg Shejwan Rice', mr: 'व्हेज शेजवान राईस', price: '₹150', img: 'images/menu-veg-biryani.jpg' }
+        ]
+      },
+      {
+        id: 'noodles',
+        en: 'Noodles',
+        mr: 'नुडल्स',
+        items: [
+          { en: 'Veg Manchurian Noodles', mr: 'व्हेज मंचुरियन नुडल्स', price: '₹130', img: 'images/menu-veg-manchurian-dry.jpg' },
+          { en: 'Veg Akkha Noodles', mr: 'व्हेज अख्खा नुडल्स', price: '₹120', img: 'images/menu-veg-manchurian-dry.jpg' },
+          { en: 'Veg Shejwan Noodles', mr: 'व्हेज शेजवान नुडल्स', price: '₹120', img: 'images/menu-veg-manchurian-dry.jpg' }
+        ]
+      },
+      {
+        id: 'chinese-soup',
+        en: 'Chinese Soup',
+        mr: 'चायनिज सूप',
+        items: [
+          { en: 'Veg Manchow Soup', mr: 'व्हेज मनचाऊ सूप', price: '₹120', img: 'images/menu-veg-manchurian-dry.jpg' }
+        ]
+      },
+      {
+        id: 'paneer-special',
+        en: 'Paneer Special',
+        mr: 'पनीर स्पेशल',
+        items: [
+          { en: 'Stuff Panner', mr: 'स्टफ पनीर', price: '₹260', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer Masala', mr: 'पनीर मसाला', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer B. Masala', mr: 'पनीर बटर मसाला', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer Tikka Masala', mr: 'पनीर टिक्का मसाला', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Panner Patiyala', mr: 'पनीर पतियाला', price: '₹210', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer Panjabi', mr: 'पनीर पंजाबी', price: '₹210', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer Tava Masala', mr: 'पनीर तवा मसाला', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer Bhurji', mr: 'पनीर भुर्जी', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Paneer Kaju Masala', mr: 'पनीर काजू मसाला', price: '₹190', img: 'images/stage-kaju-handi.jpg' },
+          { en: 'Mutter Paneer', mr: 'मटर पनीर', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Palak Paneer', mr: 'पालक पनीर', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Mashroom Masala', mr: 'मशरूम मसाला', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Paneer Panjabi Kofta', mr: 'पनीर पंजाबी कोफ्ता', price: '₹210', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Malai Kofta', mr: 'मलाय कोफ्ता', price: '₹210', img: 'images/stage-kaju-handi.jpg' },
+          { en: 'Kaju Curry', mr: 'काजू करी', price: '₹190', img: 'images/stage-kaju-handi.jpg' },
+          { en: 'Paneer Tufani', mr: 'पनीर तुफानी', price: '₹190', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Veg Angara', mr: 'व्हेज अंगारा', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Paneer Angara', mr: 'पनीर अंगारा', price: '₹190', img: 'images/stage-paneer-handi.jpg' }
+        ]
+      },
+      {
+        id: 'dal-special',
+        en: 'Dal Special',
+        mr: 'दाल स्पेशल',
+        items: [
+          { en: 'Daal Fry', mr: 'दाल फ्राय', price: '₹150', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Daal Tadka', mr: 'दाल तडका', price: '₹160', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Butter Daal Tadka', mr: 'बटर दाल तडका', price: '₹150', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Daal Kolhapuri', mr: 'दाल कोल्हापुरी', price: '₹150', img: 'images/menu-veg-kolhapuri.jpg' }
+        ]
+      },
+      {
+        id: 'shevga-special',
+        en: 'Shevga Special',
+        mr: 'शेवगा स्पेशल',
+        items: [
+          { en: 'Shevga Fry', mr: 'शेवगा फ्राय', price: '₹160', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Shevga Kentaky', mr: 'शेवगा केंटकी', price: '₹160', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Shevga Boil', mr: 'शेवगा बॉईल', price: '₹100', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Shevga Masala', mr: 'शेवगा मसाला', price: '₹160', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Shevga Handi H/F', mr: 'शेवगा हंडी (हाफ/फुल)', price: '₹330 / ₹530', img: 'images/hero-shevga-handi.jpg' },
+          { en: 'Shevga Soup', mr: 'शेवगा सूप', price: '₹120', img: 'images/stage-shevga-handi.jpg' }
+        ]
+      },
+      {
+        id: 'raita',
+        en: 'Raita',
+        mr: 'रायता',
+        items: [
+          { en: 'Mix Veg Raita', mr: 'मिक्स व्हेज रायता', price: '₹70', img: 'images/stage-mirchi-thecha.jpg' },
+          { en: 'Onion Raita', mr: 'कांदा रायता', price: '₹70', img: 'images/stage-mirchi-thecha.jpg' },
+          { en: 'Lassi', mr: 'लस्सी', price: '₹40', img: 'images/stage-kaju-handi.jpg' },
+          { en: 'Tak', mr: 'ताक', price: '₹30', img: 'images/stage-kaju-handi.jpg' },
+          { en: 'Dahi', mr: 'दही', price: 'Menu Card', img: 'images/stage-kaju-handi.jpg' }
+        ]
+      },
+      {
+        id: 'paratha',
+        en: 'Paratha',
+        mr: 'पराठा',
+        items: [
+          { en: 'Aloo Paratha - 2', mr: 'आलू पराठा - २', price: '₹180', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Gobi Paratha - 2', mr: 'गोबी पराठा - २', price: '₹180', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Mix Veg Paratha - 2', mr: 'मिक्स व्हेज पराठा - २', price: '₹180', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Paneer Paratha - 2', mr: 'पनीर पराठा - २', price: '₹180', img: 'images/menu-tandoori-roti.jpg' }
+        ]
+      },
+      {
+        id: 'mix-handis',
+        en: 'Mix Handis',
+        mr: 'मिक्स हंडी',
+        items: [
+          { en: 'Mix Veg Handi H/F', mr: 'मिक्स व्हेज हंडी (हाफ/फुल)', price: '₹390 / ₹620', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Paneer Handi H/F', mr: 'पनीर हंडी (हाफ/फुल)', price: '₹390 / ₹620', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Kaju Handi H/F', mr: 'काजू हंडी (हाफ/फुल)', price: '₹390 / ₹620', img: 'images/stage-kaju-handi.jpg' },
+          { en: 'Baingan Handi H/F', mr: 'वांगे हंडी (हाफ/फुल)', price: '₹330 / ₹530', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Shevbhaji Handi H/F', mr: 'शेवभाजी हंडी (हाफ/फुल)', price: '₹330 / ₹530', img: 'images/hero-shevga-handi.jpg' },
+          { en: 'Shevga Handi H/F', mr: 'शेवगा हंडी (हाफ/फुल)', price: '₹330 / ₹530', img: 'images/hero-shevga-handi.jpg' }
+        ]
+      },
+      {
+        id: 'vegetable',
+        en: 'Vegetable',
+        mr: 'व्हेजिटेबल',
+        items: [
+          { en: 'Veg Kolhapuri', mr: 'व्हेज कोल्हापुरी', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Veg Hydrabadi', mr: 'व्हेज हैदराबादी', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Mix Veg', mr: 'मिक्स व्हेज', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Veg Tava Masala', mr: 'व्हेज तवा मसाला', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Veg Bhuna Masala', mr: 'व्हेज भुना मसाला', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Veg Chilly Milly', mr: 'व्हेज चिली मिली', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Veg Maratha', mr: 'व्हेज मराठा', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Veg Patiyala', mr: 'व्हेज पतियाला', price: '₹210', img: 'images/stage-paneer-handi.jpg' },
+          { en: 'Chana Masala', mr: 'चना मसाला', price: '₹150', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Matki Masala', mr: 'मटकी मसाला', price: '₹140', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Bhendi Masala', mr: 'भेंडी मसाला', price: '₹150', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Gobi Masala', mr: 'गोबी मसाला', price: '₹150', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Green Peas Masala', mr: 'हिरवा वाटाणा मसाला', price: '₹190', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Soyabin Masala', mr: 'सोयाबीन मसाला', price: '₹140', img: 'images/menu-veg-manchurian-dry.jpg' },
+          { en: 'Shev Bhaji', mr: 'शेव भाजी', price: '₹130', img: 'images/hero-shevga-handi.jpg' },
+          { en: 'Aloo Matar', mr: 'बटाटा मटर', price: '₹150', img: 'images/menu-veg-kolhapuri.jpg' },
+          { en: 'Plane / Lasuni Palak', mr: 'प्लेन / लसूणी पालक', price: '₹150', img: 'images/stage-mirchi-thecha.jpg' },
+          { en: 'Lasuni Methi / Methi M.', mr: 'लसूणी मेथी / मेथी मसाला', price: '₹160', img: 'images/stage-mirchi-thecha.jpg' },
+          { en: 'Tomato Chattney', mr: 'टोमॅटो चटणी', price: '₹150', img: 'images/stage-mirchi-thecha.jpg' },
+          { en: 'Jeera Aloo', mr: 'जिरा आलू', price: '₹150', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Baingan Masala', mr: 'वांगे मसाला', price: '₹150', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Baingan Maratha', mr: 'वांगे मराठा', price: '₹150', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Tava Pithla', mr: 'तवा पिठलं', price: '₹150', img: 'images/stage-tava-pithla.jpg' }
+        ]
+      },
+      {
+        id: 'roti-bhakar',
+        en: 'Roti / Bhakar',
+        mr: 'रोटी / भाकर',
+        items: [
+          { en: 'Tandoori Roti/Plain Batter', mr: 'तंदूरी रोटी / प्लेन बटर', price: '₹15 / ₹20', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Wheet Roti / Plain Batter', mr: 'गव्हाची रोटी / बटर', price: '₹20 / ₹25', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Kulcha Plain Butter', mr: 'कुलचा प्लेन / बटर', price: '₹60', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Naan Plain Butter', mr: 'नान प्लेन / बटर', price: '₹60', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Garlic Plain Butter', mr: 'गार्लिक प्लेन / बटर', price: '₹60', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Lachha Paratha Plain Butter', mr: 'लच्छा पराठा प्लेन / बटर', price: '₹60', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Jwari / Bajari Butter', mr: 'ज्वारी / बाजरी भाकर बटर', price: '₹20 / ₹25', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Tava Chapati Butter', mr: 'तवा चपाती बटर', price: '₹20 / ₹25', img: 'images/menu-tandoori-roti.jpg' },
+          { en: 'Thecha Bhakar', mr: 'ठेचा भाकर', price: '₹80', img: 'images/menu-tandoori-roti.jpg' }
+        ]
+      },
+      {
+        id: 'rice',
+        en: 'Rice',
+        mr: 'राईस',
+        items: [
+          { en: 'Rice F/H', mr: 'राईस (फुल/हाफ)', price: '₹120 / ₹60', img: 'images/menu-veg-biryani.jpg' },
+          { en: 'Masala Rice', mr: 'मसाला राईस', price: '₹150', img: 'images/menu-veg-biryani.jpg' },
+          { en: 'Veg Pulao', mr: 'व्हेज पुलाव', price: '₹160', img: 'images/menu-veg-biryani.jpg' },
+          { en: 'Veg Biryani', mr: 'व्हेज बिर्याणी', price: '₹160', img: 'images/menu-veg-biryani.jpg' },
+          { en: 'Curd Rice', mr: 'दही भात', price: '₹150', img: 'images/menu-veg-biryani.jpg' },
+          { en: 'Daal Khichadi', mr: 'दाल खिचडी', price: '₹150', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Tadka Daal Khichadi', mr: 'तडका दाल खिचडी', price: '₹150', img: 'images/stage-tava-pithla.jpg' }
+        ]
+      },
+      {
+        id: 'sai-prasad-special',
+        en: 'Sai Prasad Special',
+        mr: 'साईप्रसाद स्पेशल',
+        items: [
+          { en: 'Shevga B/R Gravy', mr: 'शेवगा ब्लॅक/रेड ग्रेव्ही', price: '₹160', img: 'images/hero-shevga-handi.jpg' },
+          { en: 'Baingan B/R Gravy', mr: 'वांगे ब्लॅक/रेड ग्रेव्ही', price: '₹160', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Tava Pithala', mr: 'तवा पिठलं', price: '₹160', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Mirchi Thecha', mr: 'मिरची ठेचा', price: '₹60', img: 'images/stage-mirchi-thecha.jpg' },
+          { en: 'Shevga Fry', mr: 'शेवगा फ्राय', price: '₹160', img: 'images/stage-shevga-handi.jpg' },
+          { en: 'Chana Fry', mr: 'चना फ्राय', price: '₹160', img: 'images/stage-tava-pithla.jpg' },
+          { en: 'Soyabean Fry', mr: 'सोयाबीन फ्राय', price: '₹160', img: 'images/menu-veg-manchurian-dry.jpg' }
+        ]
+      }
+    ];
+
+    const REVIEWS_DATA = {
+      all: [
+        { tag: 'Sample · Handi', quote: '“Shevga Handi and Tava Pithla hit the exact homestyle balance we looked for along Karodi Rd.”', author: 'Sample Guest Note (Placeholder)' },
+        { tag: 'Sample · Family', quote: '“Spacious pure-veg seating with no smoking or drinking on site — comfortable for elders and kids.”', author: 'Sample Guest Note (Placeholder)' },
+        { tag: 'Sample · Value', quote: '“Generous Half/Full handi portions and crisp rotis within the ₹200–400 range.”', author: 'Sample Guest Note (Placeholder)' }
+      ],
+      handi: [
+        { tag: 'Sample · Handi', quote: '“Kaju Handi and Paneer Handi stayed rich until the last bite; worth the ~20–25 min prep wait.”', author: 'Sample Guest Note (Placeholder)' },
+        { tag: 'Sample · Shevga', quote: '“Mirchi Thecha with bhakar next to Shevga Handi is the standout combination here.”', author: 'Sample Guest Note (Placeholder)' }
+      ],
+      family: [
+        { tag: 'Sample · Family', quote: '“Birthday group table was handled smoothly and staff kept service polite until late evening.”', author: 'Sample Guest Note (Placeholder)' },
+        { tag: 'Sample · Pure Veg', quote: '“Reliable pure-veg kitchen open till midnight when traveling around Chhatrapati Sambhajinagar.”', author: 'Sample Guest Note (Placeholder)' }
+      ]
+    };
+
+    let currentLang = 'mr';
+    let activeStageIdx = 0;
+    let activePortionIdx = 0;
+    let activeCategory = 'all';
+    let activeReviewTab = 'all';
+    let searchQuery = '';
+
+    function t(key) {
+      return (I18N[currentLang] && I18N[currentLang][key]) || I18N.mr[key] || key;
+    }
+
+    function applyLanguage() {
+      document.documentElement.lang = currentLang === 'mr' ? 'mr' : 'en';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        el.textContent = t(k);
+      });
+      const searchInput = document.getElementById('menu-search');
+      if (searchInput) searchInput.placeholder = t('search_placeholder');
+      const toggleBtn = document.getElementById('lang-toggle');
+      if (toggleBtn) {
+        toggleBtn.setAttribute('aria-pressed', currentLang === 'mr' ? 'true' : 'false');
+        toggleBtn.textContent = currentLang === 'mr' ? 'EN / मराठी' : 'मराठी / EN';
+      }
+      renderStage();
+      renderCategoryPills();
+      renderMenu();
+      renderReviews();
+    }
+
+    function renderStage() {
+      const rail = document.getElementById('stage-rail');
+      rail.innerHTML = STAGE_DISHES.map((dish, i) => {
+        const active = i === activeStageIdx;
+        return `<button type="button" role="tab" aria-selected="${active}" data-stage-idx="${i}"
+          class="stage-rail-btn motion-btn rounded-full border px-4 py-1.5 text-xs font-bold tracking-wider ${active ? 'is-active' : 'border-royalBorder bg-surface text-ivoryMuted hover:border-saffron hover:text-ivory'}">
+          ${dish.num} · ${currentLang === 'mr' ? dish.mr : dish.en}
+        </button>`;
+      }).join('');
+
+      rail.querySelectorAll('[data-stage-idx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeStageIdx = Number(btn.dataset.stageIdx);
+          activePortionIdx = 0;
+          renderStage();
+          animateStageSwap();
+        });
+      });
+
+      const d = STAGE_DISHES[activeStageIdx];
+      const img = document.getElementById('stage-img');
+      delete img.dataset.fallbackApplied;
+      img.src = d.img;
+      img.alt = `${d.en} — ${d.mr}`;
+      img.onerror = () => handleImgFallback(img, d.en.toUpperCase(), d.portions[0].price);
+
+      document.getElementById('stage-num').textContent = `${d.num} / 0${STAGE_DISHES.length}`;
+      document.getElementById('stage-tag').textContent = currentLang === 'mr' ? d.tagMr : d.tagEn;
+      document.getElementById('stage-name').textContent = currentLang === 'mr' ? d.mr : d.en;
+      document.getElementById('stage-sub').textContent = currentLang === 'mr' ? d.en : d.mr;
+      document.getElementById('stage-desc').textContent = currentLang === 'mr' ? d.descMr : d.descEn;
+
+      const pWrap = document.getElementById('stage-portion-buttons');
+      pWrap.innerHTML = d.portions.map((p, idx) => {
+        const selected = idx === activePortionIdx;
+        return `<button type="button" data-portion-idx="${idx}"
+          class="motion-btn rounded-full border px-3.5 py-1.5 text-xs font-semibold ${selected ? 'border-saffron bg-saffron text-charcoal' : 'border-royalBorder bg-surfaceAlt text-ivoryMuted hover:border-saffron/60 hover:text-ivory'}">
+          ${currentLang === 'mr' ? p.labelMr : p.labelEn} · ${p.price}
+        </button>`;
+      }).join('');
+
+      pWrap.querySelectorAll('[data-portion-idx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activePortionIdx = Number(btn.dataset.portionIdx);
+          renderStage();
+        });
+      });
+
+      document.getElementById('stage-price').textContent = d.portions[activePortionIdx].price;
+    }
+
+    function animateStageSwap() {
+      if (window.gsap && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        gsap.fromTo('#stage-viewport', { opacity: 0.72, y: 8 }, { opacity: 1, y: 0, duration: 0.35, ease: 'power2.out' });
+      }
+    }
+
+    function stepStage(delta) {
+      activeStageIdx = (activeStageIdx + delta + STAGE_DISHES.length) % STAGE_DISHES.length;
+      activePortionIdx = 0;
+      renderStage();
+      animateStageSwap();
+    }
+
+    function setupStageGestures() {
+      document.getElementById('stage-prev').addEventListener('click', () => stepStage(-1));
+      document.getElementById('stage-next').addEventListener('click', () => stepStage(1));
+
+      const viewport = document.getElementById('stage-viewport');
+      let startX = 0;
+      let dragging = false;
+
+      viewport.addEventListener('pointerdown', e => {
+        if (e.target.closest('button')) return;
+        startX = e.clientX;
+        dragging = true;
+      });
+      window.addEventListener('pointerup', e => {
+        if (!dragging) return;
+        dragging = false;
+        const diff = e.clientX - startX;
+        if (Math.abs(diff) > 55) stepStage(diff < 0 ? 1 : -1);
+      });
+
+      document.addEventListener('keydown', e => {
+        if (document.activeElement && ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+        if (e.key === 'ArrowRight') stepStage(1);
+        if (e.key === 'ArrowLeft') stepStage(-1);
+      });
+    }
+
+    function renderCategoryPills() {
+      const pills = document.getElementById('category-pills');
+      const allPill = `<button type="button" data-cat="all" class="motion-btn rounded-full border px-4 py-1.5 text-xs font-semibold ${activeCategory === 'all' ? 'border-saffron bg-saffron text-charcoal' : 'border-royalBorder bg-surface text-ivoryMuted hover:border-saffron hover:text-ivory'}">${currentLang === 'mr' ? 'सर्व विभाग' : 'All Categories'}</button>`;
+      const catPills = MENU_CATEGORIES.map(c => {
+        const active = activeCategory === c.id;
+        return `<button type="button" data-cat="${c.id}" class="motion-btn rounded-full border px-4 py-1.5 text-xs font-semibold ${active ? 'border-saffron bg-saffron text-charcoal' : 'border-royalBorder bg-surface text-ivoryMuted hover:border-saffron hover:text-ivory'}">${currentLang === 'mr' ? c.mr : c.en}</button>`;
+      }).join('');
+      pills.innerHTML = allPill + catPills;
+
+      pills.querySelectorAll('[data-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.cat;
+          renderCategoryPills();
+          renderMenu();
+        });
+      });
+    }
+
+    function renderMenu() {
+      const q = searchQuery.trim().toLowerCase();
+      const container = document.getElementById('menu-sections');
+      let totalItems = 0;
+
+      const filteredCats = MENU_CATEGORIES
+        .filter(c => activeCategory === 'all' || c.id === activeCategory)
+        .map(c => {
+          const items = c.items.filter(item => {
+            if (!q) return true;
+            return (
+              item.en.toLowerCase().includes(q) ||
+              item.mr.toLowerCase().includes(q) ||
+              c.en.toLowerCase().includes(q) ||
+              c.mr.toLowerCase().includes(q) ||
+              item.price.toLowerCase().includes(q)
+            );
+          });
+          totalItems += items.length;
+          return { ...c, items };
+        })
+        .filter(c => c.items.length > 0);
+
+      const countEl = document.getElementById('menu-count');
+      countEl.textContent = currentLang === 'mr'
+        ? `${totalItems} पदार्थ (${filteredCats.length} विभाग)`
+        : `Showing ${totalItems} dishes across ${filteredCats.length} categories`;
+
+      if (filteredCats.length === 0) {
+        container.innerHTML = `<div class="rounded-2xl border border-royalBorder bg-surface p-10 text-center text-sm text-ivoryMuted">${currentLang === 'mr' ? 'कोणताही पदार्थ सापडला नाही. शोध रीसेट करा.' : 'No matching dishes found. Try clearing your search.'}</div>`;
+        return;
+      }
+
+      container.innerHTML = filteredCats.map(cat => `
+        <div class="space-y-4">
+          <div class="flex items-baseline justify-between border-b border-royalBorder pb-3">
+            <h3 class="font-editorial text-2xl font-bold text-ivory sm:text-3xl">
+              ${currentLang === 'mr' ? cat.mr : cat.en}
+              <span class="ml-2 text-sm font-sans font-normal text-ivoryMuted">${currentLang === 'mr' ? cat.en : cat.mr}</span>
+            </h3>
+            <span class="text-xs font-semibold uppercase tracking-widest text-saffron">${cat.items.length}</span>
+          </div>
+          <div class="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            ${cat.items.map(item => {
+              const primary = currentLang === 'mr' ? item.mr : item.en;
+              const secondary = currentLang === 'mr' ? item.en : item.mr;
+              const safeTitle = escapeXml(item.en.toUpperCase());
+              const safePrice = escapeXml(item.price);
+              return `
+                <article class="menu-card flex items-center gap-3.5 rounded-2xl p-3">
+                  <div class="h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-royalBorder bg-surfaceAlt">
+                    <img
+                      src="${item.img}"
+                      alt="${escapeXml(item.en)}"
+                      loading="lazy"
+                      class="h-full w-full object-cover"
+                      onerror="handleImgFallback(this, '${safeTitle}', '${safePrice}')"
+                    />
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <p class="truncate text-sm font-semibold text-ivory">${primary}</p>
+                    <p class="truncate text-xs text-ivoryMuted">${secondary}</p>
+                    <p class="mt-1 font-editorial text-sm font-bold text-saffron">${item.price}</p>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderReviews() {
+      const tabs = document.getElementById('review-tabs');
+      const tabDefs = [
+        { id: 'all', en: 'All Notes', mr: 'सर्व' },
+        { id: 'handi', en: 'Handi & Thecha', mr: 'हंडी व ठेचा' },
+        { id: 'family', en: 'Family & Veg', mr: 'फॅमिली व व्हेज' }
+      ];
+      tabs.innerHTML = tabDefs.map(td => {
+        const active = activeReviewTab === td.id;
+        return `<button type="button" data-rev="${td.id}" class="motion-btn rounded-full border px-4 py-1.5 text-xs font-semibold ${active ? 'border-saffron bg-saffron text-charcoal' : 'border-royalBorder bg-surface text-ivoryMuted hover:border-saffron hover:text-ivory'}">${currentLang === 'mr' ? td.mr : td.en}</button>`;
+      }).join('');
+
+      tabs.querySelectorAll('[data-rev]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeReviewTab = btn.dataset.rev;
+          renderReviews();
+        });
+      });
+
+      const list = REVIEWS_DATA[activeReviewTab] || REVIEWS_DATA.all;
+      document.getElementById('review-cards').innerHTML = list.map(r => `
+        <article class="menu-card flex flex-col justify-between rounded-2xl p-6">
+          <div>
+            <span class="inline-block rounded-full border border-saffron/35 bg-saffron/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-widest text-saffron">${r.tag}</span>
+            <p class="mt-4 font-editorial text-lg leading-relaxed text-ivory">${r.quote}</p>
+          </div>
+          <p class="mt-5 text-xs text-ivoryMuted">${r.author}</p>
+        </article>
+      `).join('');
+    }
+
+    function initMotions() {
+      if (!window.gsap || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      gsap.registerPlugin(ScrollTrigger);
+
+      gsap.from('.hero-stagger', {
+        y: 22,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.09,
+        ease: 'power3.out',
+        clearProps: 'transform'
+      });
+
+      gsap.from('.craft-card', {
+        y: 26,
+        opacity: 0,
+        duration: 0.7,
+        stagger: 0.14,
+        ease: 'power2.out',
+        clearProps: 'transform',
+        scrollTrigger: {
+          trigger: '#craft',
+          start: 'top 82%',
+          once: true
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('lang-toggle').addEventListener('click', () => {
+        currentLang = currentLang === 'mr' ? 'en' : 'mr';
+        applyLanguage();
+      });
+
+      const searchInput = document.getElementById('menu-search');
+      searchInput.addEventListener('input', e => {
+        searchQuery = e.target.value;
+        renderMenu();
+      });
+
+      document.getElementById('menu-reset').addEventListener('click', () => {
+        searchQuery = '';
+        searchInput.value = '';
+        activeCategory = 'all';
+        renderCategoryPills();
+        renderMenu();
+      });
+
+      setupStageGestures();
+      applyLanguage();
+      initMotions();
+    });
+  </script>
+</body>
+</html>
